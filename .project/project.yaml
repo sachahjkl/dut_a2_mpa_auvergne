@@ -1,0 +1,8 @@
+name: "dut_a2_mpa_auvergne"
+description: "https://dut_a2_mpa_auvergne.gitlab.io/dut_a2_mpa_auvergne/ - Site de présentation de la région Auvergne-Rhône-Alpes dans le contexte du cours de DUT \"MPA\"\r\n\r\n\r\n"
+topics: []
+homepage: ""
+source:
+  provider: gitlab
+  namespace: "dut_a2_mpa_auvergne"
+  path: "dut_a2_mpa_auvergne/dut_a2_mpa_auvergne"

@@ -1,0 +1,13 @@
+{
+  "name": "dut-a2-mpa-auvergne",
+  "private": true,
+  "scripts": {
+    "lint": "oxlint js/svg.js",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check ."
+  },
+  "devDependencies": {
+    "oxfmt": "^0.63.0",
+    "oxlint": "^1.78.0"
+  }
+}

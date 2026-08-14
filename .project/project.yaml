@@ -1,8 +1,0 @@
-name: "dut_a2_mpa_auvergne"
-description: "https://sachahjkl.github.io/dut_a2_mpa_auvergne/ - Site de présentation de la région Auvergne-Rhône-Alpes dans le contexte du cours de DUT \"MPA\"\r\n\r\n\r\n"
-topics: []
-homepage: "https://sachahjkl.github.io/dut_a2_mpa_auvergne/"
-source:
-  provider: github
-  namespace: "sachahjkl"
-  path: "sachahjkl/dut_a2_mpa_auvergne"
